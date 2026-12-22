@@ -1,0 +1,1 @@
+(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([[14],{"873b":function(e,n,t){"use strict";t.r(n);var l=function(){var e=this,n=e.$createElement,t=e._self._c||n;return t("q-page",[t("p",[e._v("EM CONSTRUÇÃO")])])},u=[],a=t("2877"),c={},p=Object(a["a"])(c,l,u,!1,null,null,null);n["default"]=p.exports}}]);
